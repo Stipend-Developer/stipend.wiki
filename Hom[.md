@@ -19,6 +19,8 @@ This wiki contains additional development information and answers questions abou
 - [v4.0.0.0 QT Wallet - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/stipend-linux-4.0.0.0.zip)
 - [v4.0.0.0 QT Wallet - Raspberry Pi Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/stipend-rpi-4.0.0.0.zip)
 
+The above links reference QT Wallet downloads for each individual OS. To install, simply download the respective wallet process for your OS and open like a typical application.
+
 ***
 
 - [v4.0.0.0 Bootstrap - 6/13/18](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/bootstrap-6_13_18.zip)
