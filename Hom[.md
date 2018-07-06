@@ -29,6 +29,8 @@ The above links reference QT Wallet downloads for each individual OS. To install
 
 The above links reference miscellaneous items for use with the Stipend network. 
 
+***
+
 ## Social Media Pages
 
 - Twitter: https://twitter.com/StipendOff/ 
