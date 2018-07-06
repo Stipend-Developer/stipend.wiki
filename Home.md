@@ -9,7 +9,9 @@ This wiki contains additional development information and answers questions abou
 - [Support/FAQ](support)
 - [Building Daemon/Wallet](contribution-guidelines)
 - [Masternode Setup](masternode-setup)
-- [Latest Release](releases)
-- [Social Media Pages](social-media)
 
 ***
+
+## Latest Release
+
+## Social Media Pages
