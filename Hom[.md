@@ -27,4 +27,6 @@ The above links reference QT Wallet downloads for each individual OS. To install
 - [v4.0.0.0 Updated Nodes List](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.5/Nodes.txt)
 - [v4.0.0.0 Daemon Process - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/precompiled-daemon-4.0.0.0.zip)
 
+The above links reference miscellaneous items for use with the Stipend network. 
+
 ## Social Media Pages
