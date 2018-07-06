@@ -22,6 +22,6 @@ This wiki contains additional development information and answers questions abou
 ***
 
 - [v4.0.0.0 Daemon Process - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/precompiled-daemon-4.0.0.0.zip)
-- [v4.0.0.0 Updated Bootstrap - 6/13/18](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/bootstrap-6_13_18.zip)
+- [v4.0.0.0 Bootstrap - 6/13/18](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/bootstrap-6_13_18.zip)
 
 ## Social Media Pages
