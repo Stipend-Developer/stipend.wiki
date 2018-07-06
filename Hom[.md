@@ -17,6 +17,7 @@ This wiki contains additional development information and answers questions abou
 - [v4.0.0.0 - Windows Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/stipend-win-4.0.0.0.zip)
 - [v4.0.0.0 - Mac Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/stipend-mac-4.0.0.0.zip)
 - [v4.0.0.0 - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/stipend-linux-4.0.0.0.zip)
+- [v4.0.0.0 - Raspberry Pi Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/stipend-rpi-4.0.0.0.zip)
 
 
 ## Social Media Pages
