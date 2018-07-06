@@ -14,4 +14,6 @@ This wiki contains additional development information and answers questions abou
 
 ## Latest Release
 
+- [Windows Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/stipend-win-4.0.0.0.zip)
+
 ## Social Media Pages
