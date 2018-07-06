@@ -1,3 +1,7 @@
+# Stipend Wiki
+
+This wiki contains additional development information and answers questions about Stipend.
+
 **Contents**
 
 - [Support/FAQ](support)
