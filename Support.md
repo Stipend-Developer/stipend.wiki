@@ -42,6 +42,13 @@ Before setting up a Masternode, you must make sure that your collateral transact
 
 ### Optimizing Staking Inputs
 
+There are a few different ways to optimize your staking. Perhaps the most convenient and beneficial way is to simply split your coins into multiple different addresses. Your wallet will do this by default over time. The point of doing this is to artificially create more inputs, all of which can find a stake at any given time. For example:
+
+- You have a single input containing 1000 SPD in your wallet. This input can receive a single stake. When it does, the input will need to re-mature, so you will have to wait another 24 hours before the input will be able to stake again. This means that you have the ability to receive only a single stake daily.
+- You have two inputs each containing 500 SPD. These two inputs each will have less coin weight than they would combined; however when one input receives a stake and needs to re-mature, the other input will still be actively trying to receive a PoS block. This means that you have the opportunity to receive two stakes daily
+
+Using the above example, in spite of the fact that the individual with two inputs can receive two stakes daily, the individual with one input has a greater chance of finding a stake, due to a higher coin weight. If the network weight is high enough, the individual with a single input will get more stakes, simple because neither may get more than a block daily. In order to truly optimize your staking returns, experiment with multiple input sizes and see which works best with the current network weight.
+
 ***
 
 ### Masternode Errors
