@@ -29,4 +29,8 @@ A Masternode refers to the idea of putting up a specific number of coins (5000 S
 
 ***
 
-## Staking vs Masternode Rewards
+### Staking vs Masternode Rewards
+
+***
+
+## Wallet and Daemon
