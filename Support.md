@@ -21,6 +21,10 @@ This page primarily contains answers to common issues and questions that people 
 
 ### Staking vs Masternode 
 
+### Maturation Time
+
+### Input Size/Optimization
+
 ***
 
 ## Masternodes
