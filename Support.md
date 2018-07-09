@@ -53,6 +53,26 @@ Using the above example, in spite of the fact that the individual with two input
 
 ### Masternode Statuses
 
+0 = Your Masternode has not been processed by the network yet. This could be for a multitude of reasons, but you probably just need to start/restart it from your Desktop wallet.
+
+1 = Your Masternode has been successfully enabled through a "hot-wallet" configuration. It is actively participating in the Stipend network, and as a result you will soon be receiving rewards. If you want to ensure that it's running, you can check to see if it's listed on our block explorer (spd.overemo.com / explorer.stipend.me).
+
+2 = Your Masternode is configured improperly or is unable to be found by the network. This means primarily that something is wrong with your Masternode. Make sure to check over every aspect of the configuration (Privkey, TXID, Output Index), and ensure that your collateral transaction has at least 600 confirmations.
+
+3 = Your Masternode is currently inactive.
+
+4 = Your Masternode collateral hasn't reached the minimum of 600 confirmations. Please refer to the number of confirmations in your wallet, this typically takes ~15-18 hours.
+
+5 = NOT USED
+
+6 = Your Masternode port is closed.
+
+7 = Your Masternode port is open.
+
+8 = Your Masternode is currently syncing. You must wait for it to finish syncing before starting from your Desktop wallet.
+
+9 = Your Masternode has been successfully enabled from a "cold-wallet" installed on a remote computer. It is actively participating in the Stipend network, and as a result you will soon be receiving rewards. If you want to ensure that it's running, you can check to see if it's listed on our block explorer (spd.overemo.com / explorer.stipend.me).
+
 ***
 
 ### Is My Masternode Running?
