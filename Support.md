@@ -15,7 +15,9 @@ This page primarily contains answers to common issues and questions that people 
 
 ## Staking
 
-### Staking Rewards vs Masternode Rewards
+- [Staking vs Masternode](#stake-vs-masternode)
+
+### Staking vs Masternode 
 
 ***
 
