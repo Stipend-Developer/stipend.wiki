@@ -14,7 +14,11 @@ Staking refers to the process of holding coins in your open wallet, connected to
 
 A Masternode refers to the idea of putting up a specific number of coins (5000 SPD) as collateral to create a full node. This node will actively participate in the Stipend network, propagating and verifying transactions and the like. Over time, as a reward for keeping a Masternode active, you'll receive rewards paid to the collateral's address. Running a Masternode does come with some costs, though, as you must keep an active daemon process running 24/7 on an external VPS and have a verified collateral transaction that you can't interact with so long as the Masternode is running.   
 
+***
+
 **Contents**
 - [Staking vs Masternode Rewards](#staking-masternodes-rewards)
 - [Staking Maturation Time](#staking-maturation)
 - [Masternode Collateral Maturation Time](#masternode-maturation)
+
+***
