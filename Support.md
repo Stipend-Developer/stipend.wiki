@@ -7,5 +7,36 @@ This page primarily contains answers to common issues and questions that people 
 **Contents**
 
 - [Staking](#staking) 
+- [Masternodes](#masternodes)
+- [Wallet](#wallet)
+- [Daemon](#daemon)
 
 ## Staking
+
+
+
+
+
+
+
+
+
+
+## Masternodes
+
+
+
+
+
+
+
+
+
+## Wallet
+
+
+
+
+
+
+## Daemon
