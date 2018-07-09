@@ -6,7 +6,8 @@ This wiki contains additional development information and answers questions abou
 
 **Contents**
 
-- [Rewards Support/FAQ](rewards-support)
+- [Staking Support/FAQ](staking-support)
+- [Masternode Support/FAQ](masternode-support)
 - [Software Support/FAQ](software-support)
 - [Building Daemon/Wallet](contribution-guidelines)
 - [Masternode Setup](masternode-setup)
