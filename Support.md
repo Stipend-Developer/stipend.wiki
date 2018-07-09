@@ -6,6 +6,8 @@ This page primarily contains answers to common issues and questions that people 
 
 ## Staking / Masternode
 
+**Contents**
+
 - [Staking vs Masternode](#stake-vs-masternode)
 - [Maturation Time](#maturation)
 - [Input Size/Optimization](#optimization)
