@@ -4,15 +4,6 @@ This page primarily contains answers to common issues and questions that people 
 
 ***
 
-**Contents**
-
-- [Staking](#staking) 
-- [Masternodes](#masternodes)
-- [Wallet](#wallet)
-- [Daemon](#daemon)
-
-***
-
 ## Staking / Masternode
 
 - [Staking vs Masternode](#stake-vs-masternode)
