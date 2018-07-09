@@ -19,7 +19,7 @@ A Masternode refers to the idea of putting up a specific number of coins (5000 S
 ***
 
 **Contents**
-- [Staking vs Masternode Rewards](#staking-masternodes-rewards)
+- [Staking vs Masternode Rewards](#staking-vs-masternode-rewards)
 - [Staking Maturation Time](#staking-maturation)
 - [Masternode Collateral Maturation Time](#masternode-maturation)
 - [Optimizing Staking Inputs](#staking-inputs)
