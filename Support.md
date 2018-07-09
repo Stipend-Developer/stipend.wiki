@@ -63,8 +63,8 @@ Using the above example, in spite of the fact that the individual with two input
 
 4 = Your Masternode collateral hasn't reached the minimum of 600 confirmations. Please refer to the number of confirmations in your wallet, this typically takes ~15-18 hours.
 
-5 = Not currently used \n 
-6 = Your Masternode port is closed. \n
+5 = Not currently used \ 
+6 = Your Masternode port is closed. \
 7 = Your Masternode port is open.
 
 8 = Your Masternode is currently syncing. You must wait for it to finish syncing before starting from your Desktop wallet.
