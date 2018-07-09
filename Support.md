@@ -8,6 +8,22 @@ This page primarily contains answers to common issues and questions that people 
 - [Staking/Masternodes](#staking/masternodes)
 - [Wallet/Daemon](#wallet/daemon)
 
+/
+/
+/
+//
+
+
+/
+/
+/
+/
+/
+/
+/
+/
+/
+/
 ## Staking/Masternodes
 
 Staking refers to the process of holding coins in your open wallet, connected to the network. Over time, your coins will "stake" in a process similar to mining, in which they'll earn SPD based on the number of coins that are staking. The more coins that are staking, the more likely that you'll get a stake over time, however the chance of you earning a reward is still random throughout. As a result, the estimated time mentioned in the wallet simply refers to the average time that you'll receive a reward by. 
