@@ -11,32 +11,18 @@ This page primarily contains answers to common issues and questions that people 
 - [Wallet](#wallet)
 - [Daemon](#daemon)
 
+***
+
 ## Staking
 
-
-
-
-
-
-
-
-
+***
 
 ## Masternodes
 
-
-
-
-
-
-
-
+***
 
 ## Wallet
 
-
-
-
-
+***
 
 ## Daemon
