@@ -53,3 +53,7 @@ In order to check if your Masternode is currently running, first check to see if
 - For those users whom implemented a "cold-wallet" configuration, go to your VPS and type "./stipendd masternode status". If your VPS shows a status of "9," then your Masternode is currently active. If your VPS shows any other status, refer to the above section regarding Masternode statuses - [Status Guide](#masternode-statuses)
 
 - For those users whom implemented a "hot-wallet" configuration, go to "Help/Debug Window/Console" in your Desktop wallet and type "masternode status". If your VPS shows a status of "1," then your Masternode is currently active. If your VPS shows any other status, refer to the above section regarding Masternode statuses - [Status Guide](#masternode-statuses)
+
+***
+
+### Where Are My Rewards?
