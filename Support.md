@@ -19,7 +19,6 @@ A Masternode refers to the idea of putting up a specific number of coins (5000 S
 ***
 
 **Contents**
-- [Staking vs Masternode Rewards](#staking-vs-masternode-rewards)
 - [Staking Maturation Time](#staking-maturation-time)
 - [Masternode Collateral Maturation Time](#masternode-collateral-maturation-time)
 - [Optimizing Staking Inputs](#optimizing-staking-inputs)
@@ -29,11 +28,9 @@ A Masternode refers to the idea of putting up a specific number of coins (5000 S
 
 ***
 
-### Staking vs Masternode Rewards
-
-***
-
 ### Staking Maturation Time
+
+In order to ensure the security of the network, all coins in your Stipend wallet will take 24 hours to mature. If you move your coins or send a transaction that includes an input that is currently staking, those coins will have to re-mature. 
 
 ***
 
