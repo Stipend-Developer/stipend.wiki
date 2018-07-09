@@ -36,6 +36,8 @@ In order to ensure the security of the network, all coins in your Stipend wallet
 
 ### Masternode Collateral Maturation Time
 
+Before setting up a Masternode, you must make sure that your collateral transaction--exactly 5000 SPD--has at least 600 confirmations. Once your Masternode becomes active, however, you will receive your first reward relatively quickly. It should take ~15-18 hours for your collateral to reach the 600 confirmations.
+
 ***
 
 ### Optimizing Staking Inputs
