@@ -57,3 +57,5 @@ In order to check if your Masternode is currently running, first check to see if
 ***
 
 ### Where Are My Rewards?
+
+Due to Stipend's implemented queue system, Masternode rewards are actually pretty regular throughout. You'll receive a reward when your Masternode is the Masternode that hasn't received a reward in the longest period of time. This is also why you receive a reward quickly when you first start your Masternode--because the system realizes that you've never received a reward, and thus bumps you to the front of the queue.
