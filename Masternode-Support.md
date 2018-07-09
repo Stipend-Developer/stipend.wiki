@@ -11,14 +11,14 @@ A Masternode refers to the idea of putting up a specific number of coins (5000 S
 ***
 
 **Contents**
-- [Masternode Collateral Maturation Time](#masternode-collateral-maturation-time)
+- [Collateral Maturation Time](#collateral-maturation-time)
 - [Masternode Statuses](#masternode-statuses)
 - [Is My Masternode Running?](#is-my-masternode-running)
 - [Where Are My Rewards?](#where-are-my-rewards)
 
 ***
 
-### Masternode Collateral Maturation Time
+### Collateral Maturation Time
 
 Before setting up a Masternode, you must make sure that your collateral transaction--exactly 5000 SPD--has at least 600 confirmations. Once your Masternode becomes active, however, you will receive your first reward relatively quickly. It should take ~15-18 hours for your collateral to reach the 600 confirmations.
 
