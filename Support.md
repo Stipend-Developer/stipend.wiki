@@ -30,7 +30,7 @@ A Masternode refers to the idea of putting up a specific number of coins (5000 S
 
 ### Staking Maturation Time
 
-In order to ensure the security of the network, all coins in your Stipend wallet will take 24 hours to mature. If you move your coins or send a transaction that includes an input that is currently staking, those coins will have to re-mature. 
+In order to ensure the security of the network, all coins in your Stipend wallet will take 24 hours to mature. If you move your coins or send a transaction that includes coins that are currently staking, those coins will have to re-mature. You can use the "Coin Control" Feature that can be enabled in your wallet's settings to pick and choose the coins sent in a transaction, ensuring that you don't accidentally interfere with your staking coins.
 
 ***
 
