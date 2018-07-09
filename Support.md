@@ -7,3 +7,5 @@ This page primarily contains answers to common issues and questions that people 
 **Contents**
 
 - [Staking](#staking) 
+
+## Staking
