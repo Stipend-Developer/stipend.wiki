@@ -6,7 +6,7 @@ This page primarily contains answers to common issues and questions that people 
 
 **Contents**
 - [Staking and Masternodes](#staking-masternodes)
-- [Wallet and Daemon](#wallet-daemon)
+- [Wallet and Daemon](#wallet-and-daemon)
 
 ***
 
