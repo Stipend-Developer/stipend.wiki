@@ -35,3 +35,5 @@ Using the above example, in spite of the fact that the individual with two input
 ***
 
 ### Where Are My Rewards?
+
+Staking is inherently random. The only true way to improve your chances of receiving a stake is to increase the number of coins staking in your wallet. As a result, it's impossible to predict when you'll receive a reward. Simply keep your wallet open and unlocked and you'll get rewarded eventually. 
