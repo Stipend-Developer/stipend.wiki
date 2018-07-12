@@ -38,4 +38,6 @@ If that doesn't work, you can install all Boost development packages with:
 
     sudo apt-get install libboost-all-dev
 
-Regarding Berkeley, 
+Regarding Berkeley, we currently build using db53. You can install the necessary packages with:
+
+    sudo apt-get install libdb5.3++-dev libdb5.3-dev
