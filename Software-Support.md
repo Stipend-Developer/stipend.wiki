@@ -42,4 +42,8 @@ The GUI Wallet is perhaps the most important piece of software connected to Stip
 
 ***
 
+### Enabling Coin Control
+
+***
+
 ### UTXO Splitting
