@@ -57,3 +57,7 @@ Now that all the libraries are installed, all that's necessary is to simply comp
 Now that all the libraries are installed, all that's necessary is to simply compile the GUI wallet. Helpfully, we have a shell file that already includes all the necessary commands to do so:
 
     sudo ./compile-qt.sh
+
+## Building on Windows:
+
+The following sections outlines the steps necessary to build the stipendd/Stipend-Qt executables on a Windows OS.
