@@ -4,31 +4,19 @@ This page primarily contains answers to common issues and questions that people 
 
 ***
 
-## Dependencies
+**Contents**
+- [Collateral Maturation Time](#collateral-maturation-time)
+- [Masternode Statuses](#masternode-statuses)
+- [Is My Masternode Running?](#is-my-masternode-running)
+- [Where Are My Rewards?](#where-are-my-rewards)
 
-These dependencies are required:
-
- Library     | Purpose          | Description
- -------------------------|--------------------------------------------|------------------------------------------------
- libssl      | Crypto           | Random Number Generation
- libgmp      | Secp256k1        | Secp256k1 Dependency
- libboost    | Utility          | Library for threading, data structures, etc
- libevent    | Networking       | OS independent asynchronous networking
- libdb5.3    | Berkeley DB      | Wallet storage (only needed when wallet enabled)
- libsecp256k1| Secp256k1        | Elliptic Curve Cryptography
-
-Optional dependencies:
-
- Library     | Purpose          | Description
- -------------------------|--------------------------------------------|------------------------------------------------
- miniupnpc   | UPnP Support     | Firewall-jumping support
- qt          | GUI              | GUI toolkit (only needed when GUI enabled)
- protobuf    | Payments in GUI  | Data interchange format used for payment protocol (only needed when GUI enabled)
- libqrencode | QR codes in GUI  | Optional for generating QR codes (only needed when GUI enabled)
+***
 
 ## Ubuntu/Linux Build:
 
 The following sections outlines the steps necessary to build the stipendd/Stipend-Qt executables on an Ubuntu system.
+
+***
 
 ### Dependencies
 
@@ -55,3 +43,5 @@ To build with Qt 5, you need the following:
 libqrencode (optional) can be installed with:
 
     sudo apt-get install libqrencode-dev
+
+***
