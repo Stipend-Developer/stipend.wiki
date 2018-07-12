@@ -50,6 +50,8 @@ If you find your daemon or wallet with no connections, you'll need to manually a
 
 ### Balance Discrepancies
 
+If you find your GUI wallet with a discrepancy regarding the balance, the first thing you should do in your wallet is go to "Help", then click on "Debug Window," and the Console tab. Type the word "repairwallet" (no quotes), and see if the problem resolves itself. Otherwise, you'll probably need to resync your copy of the chain, which you can do through applying the latest version of the bootstrap, as mentioned [here](#no-connections)
+
 ***
 
 ### Updating Daemon
