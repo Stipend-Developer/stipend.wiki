@@ -9,9 +9,9 @@ This wiki contains additional development information and answers questions abou
 - [Staking Support/FAQ](staking-support)
 - [Masternode Support/FAQ](masternode-support)
 - [Software Support/FAQ](software-support)
-- [Building Daemon/Wallet - Ubuntu](building-ubuntu)
-- [Building Daemon/Wallet - Windows](building-windows)
-- [Building Daemon/Wallet - Mac](building-mac)
+- [Building Daemon/Wallet - Ubuntu](building-on-ubuntu)
+- [Building Daemon/Wallet - Windows](building-on-windows)
+- [Building Daemon/Wallet - Mac](building-on-mac)
 - [Masternode Setup](masternode-setup)
 
 ***
