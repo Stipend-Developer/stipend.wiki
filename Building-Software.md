@@ -6,7 +6,27 @@ This page primarily contains answers to common issues and questions that people 
 
 ## Dependencies
 
-Build requirements:
+These dependencies are required:
+
+ Library     | Purpose          | Description
+ -------------------------|--------------------------------------------|------------------------------------------------
+ libssl      | Crypto           | Random Number Generation
+ libgmp      | Secp256k1        | Secp256k1 Dependency
+ libboost    | Utility          | Library for threading, data structures, etc
+ libevent    | Networking       | OS independent asynchronous networking
+ libdb4.8    | Berkeley DB      | Wallet storage (only needed when wallet enabled)
+ libsecp256k1| Secp256k1        | Elliptic Curve Cryptography
+
+Optional dependencies:
+
+ Library     | Purpose          | Description
+ -------------------------|--------------------------------------------|------------------------------------------------
+ miniupnpc   | UPnP Support     | Firewall-jumping support
+ qt          | GUI              | GUI toolkit (only needed when GUI enabled)
+ protobuf    | Payments in GUI  | Data interchange format used for payment protocol (only needed when GUI enabled)
+ libqrencode | QR codes in GUI  | Optional for generating QR codes (only needed when GUI enabled)
+
+## Ubuntu/Linux Build:
 
     sudo apt-get install build-essential libtool automake autotools-dev autoconf pkg-config libssl-dev libgmp3-dev libevent-dev bsdmainutils
 
