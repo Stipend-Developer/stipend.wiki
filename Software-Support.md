@@ -63,6 +63,12 @@ In order to update the daemon when a new version comes out, simply follow the fo
 - Remove the old daemon (sudo rm stipendd)
 - Download the new daemon (sudo wget [daemon download link])
 - Unzip daemon from zip file (sudo unzip [daemon zip file])
+- Start new daemon process (sudo ./stipendd --daemon)
+- Check to see if it's running (sudo ./stipendd getinfo)
+
+One-liner: 
+
+- sudo apt-get install wget unzip; sudo killall stipendd; sleep 3; sudo rm stipendd; sudo wget https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/precompiled-daemon-4.0.0.1.zip; sudo unzip precompiled-daemon-4.0.0.1.zip; sudo rm precompiled-daemon-4.0.0.1.zip; sudo ./stipendd --daemon; sudo ./stipendd getinfo
 
 ***
 
