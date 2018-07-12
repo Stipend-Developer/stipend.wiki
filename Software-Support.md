@@ -28,7 +28,7 @@ The GUI Wallet is perhaps the most important piece of software connected to Stip
 
 ### No Connections
 
-If you find your daemon or wallet with no connections, you'll need to manually add connections through the stipend.conf file. The easiest way to do this, and also the fastest way to sync with the network, is to use the latest release of the bootstrap, which you can find [here](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/bootstrap-7_11_18.zip). In order to apply the bootstrap, simply look over the following steps:
+If you find your daemon or wallet with no connections, you'll need to manually add connections through the stipend.conf file. The easiest way to do this, and also the fastest way to sync with the network, is to use the latest release of the bootstrap, which you can find [here](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/bootstrap-7_11_18.zip). In order to learn how to apply the bootstrap, simply look over the following steps:
 
 ***
 
