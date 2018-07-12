@@ -13,7 +13,7 @@ This page primarily contains answers to common issues and questions that people 
 
 ## Building on Ubuntu:
 
-The following sections outlines the steps necessary to build the stipendd/Stipend-Qt executables on an Ubuntu system.
+The following sections outlines the steps necessary to build the stipendd/Stipend-Qt executables on an Ubuntu OS.
 
 ***
 
