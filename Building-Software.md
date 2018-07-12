@@ -51,3 +51,9 @@ Now that all the libraries are installed, all that's necessary to compile the da
 
     sudo ./compile-daemon.sh
     sudo strip stipendd
+
+### Stipend-QT
+
+Now that all the libraries are installed, all that's necessary to compile the GUI wallet. Helpfully, we have a shell file that already includes all the necessary commands to do so:
+
+    sudo ./compile-qt.sh
