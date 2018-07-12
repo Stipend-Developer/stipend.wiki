@@ -14,6 +14,7 @@ Staking refers to the process of holding coins in your open wallet, connected to
 - [Staking Maturation Time](#staking-maturation-time)
 - [Optimizing Staking Inputs](#optimizing-staking-inputs)
 - [Where Are My Rewards?](#where-are-my-rewards)
+- [What is an Orphan?](#what-is-an-orphan)
 
 ***
 
@@ -37,3 +38,9 @@ Using the above example, in spite of the fact that the individual with two input
 ### Where Are My Rewards?
 
 Staking is inherently random. The only true way to improve your chances of receiving a stake is to increase the number of coins staking in your wallet. As a result, it's impossible to predict when you'll receive a reward. Simply keep your wallet open and unlocked and you'll get rewarded eventually. Make sure that your wallet is unlocked and you're connected to the network as well. If you continue to have problems, contact one of the developers in the Discord: https://discord.gg/5JJgTwd
+
+### What is an Orphan?
+
+"Orphan blocks are those blocks which are not accepted into the blockchain network due to a time lag in the acceptance of the block in question into the blockchain as compared to the other qualifying block. Orphan blocks are valid and verified blocks, but are rejected ones. They are also called detached blocks as they exist in isolation from the blockchain."
+
+In regards to Stipend, an orphan block in relation to a stake simply refers to an instance where someone else found a stake at the same time, but theirs was accepted just a little bit faster. As a result, in spite of the fact that they're both valid, the other stake is the one added to the chain.
