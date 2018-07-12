@@ -4,6 +4,12 @@ This page primarily contains answers to common issues and questions that people 
 
 ***
 
+## Building on Ubuntu:
+
+The following sections outlines the steps necessary to build the stipendd/Stipend-Qt executables on an Ubuntu OS.
+
+***
+
 **Contents**
 - [Building on Ubuntu](#building-on-ubuntu)
 - [Building on Windows](#building-on-windows)
@@ -11,9 +17,9 @@ This page primarily contains answers to common issues and questions that people 
 
 ***
 
-## Building on Ubuntu:
 
-The following sections outlines the steps necessary to build the stipendd/Stipend-Qt executables on an Ubuntu OS.
+
+
 
 ***
 
