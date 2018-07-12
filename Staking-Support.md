@@ -43,4 +43,4 @@ Staking is inherently random. The only true way to improve your chances of recei
 
 "Orphan blocks are those blocks which are not accepted into the blockchain network due to a time lag in the acceptance of the block in question into the blockchain as compared to the other qualifying block. Orphan blocks are valid and verified blocks, but are rejected ones. They are also called detached blocks as they exist in isolation from the blockchain."
 
-In regards to Stipend, an orphan block in relation to a stake simply refers to an instance where someone else found a stake at the same time, but theirs was accepted just a little bit faster. As a result, in spite of the fact that they're both valid, the other stake is the one added to the chain.
+In regards to Stipend, an orphan block in relation to a stake simply refers to an instance where someone else found a stake at the same time, but theirs was accepted just a little bit faster. As a result, in spite of the fact that they're both valid, the other stake is the one added to the chain. Don't worry if you get an orphan, nothing's inherently wrong. Just keep staking and you'll find another valid stake soon.
