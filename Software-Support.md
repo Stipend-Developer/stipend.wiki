@@ -18,6 +18,7 @@ The GUI Wallet is perhaps the most important piece of software connected to Stip
 
 **Contents**
 - [No Connections](#no-connections)
+- [Where is my Data Folder?](#where-is-my-data-folder)
 - [Balance Discrepancies](#balance-discrepancies)
 - [Updating Daemon](#updating-daemon)
 - [Updating Wallet](#updating-wallet)
