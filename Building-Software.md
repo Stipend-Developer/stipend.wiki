@@ -5,13 +5,13 @@ This page primarily contains answers to common issues and questions that people 
 ***
 
 **Contents**
-- [Ubuntu/Linux Build](#ubuntu-linux-build)
-- [Windows Build](#windows-build)
-- [Mac Build](#mac-build)
+- [Building on Ubuntu](#building-on-ubuntu)
+- [Building on Windows](#building-on-windows)
+- [Building on Mac](#building-on-mac)
 
 ***
 
-## Ubuntu/Linux Build:
+## Building on Ubuntu:
 
 The following sections outlines the steps necessary to build the stipendd/Stipend-Qt executables on an Ubuntu system.
 
