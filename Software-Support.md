@@ -61,8 +61,8 @@ In order to update the daemon when a new version comes out, simply follow the fo
 - Install libraries (sudo apt-get install wget unzip)
 - Kill the stipendd process (sudo killall stipendd)
 - Remove the old daemon (sudo rm stipendd)
-- Download the new daemon (sudo wget [insert link of new daemon here])
-- Unzip daemon from zip file (sudo unzip [insert name of new daemon zip file here])
+- Download the new daemon (sudo wget [daemon download link])
+- Unzip daemon from zip file (sudo unzip [daemon zip file])
 
 ***
 
