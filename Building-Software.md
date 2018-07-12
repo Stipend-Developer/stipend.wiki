@@ -41,3 +41,13 @@ If that doesn't work, you can install all Boost development packages with:
 Regarding Berkeley, we currently build using db53. You can install the necessary packages with:
 
     sudo apt-get install libdb5.3++-dev libdb5.3-dev
+
+If you want to build Stipend-Qt, make sure that the required packages for Qt development are installed. Qt 5 is necessary to build the GUI. If both Qt 4 and Qt 5 are installed, Qt 5 will be used.
+
+To build with Qt 5, you need the following:
+
+    sudo apt-get install libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-dev-tools libprotobuf-dev protobuf-compiler
+
+libqrencode (optional) can be installed with:
+
+    sudo apt-get install libqrencode-dev
