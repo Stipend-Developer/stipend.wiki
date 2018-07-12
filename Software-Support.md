@@ -56,7 +56,7 @@ If you find your GUI wallet with a discrepancy regarding the balance, the first 
 
 ### Updating Daemon
 
-In order to update the daemon when a new version comes out, simply follow the following steps, or copy and paste the one-liner at the end of this section:
+In order to update the daemon when a new version comes out, simply follow the following steps:
 
 - Install libraries (sudo apt-get install wget unzip)
 - Kill the stipendd process (sudo killall stipendd)
