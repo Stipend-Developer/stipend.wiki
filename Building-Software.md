@@ -5,10 +5,9 @@ This page primarily contains answers to common issues and questions that people 
 ***
 
 **Contents**
-- [Collateral Maturation Time](#collateral-maturation-time)
-- [Masternode Statuses](#masternode-statuses)
-- [Is My Masternode Running?](#is-my-masternode-running)
-- [Where Are My Rewards?](#where-are-my-rewards)
+- [Ubuntu/Linux Build](#ubuntu-linux-build)
+- [Windows Build](#windows-build)
+- [Mac Build](#mac-build)
 
 ***
 
