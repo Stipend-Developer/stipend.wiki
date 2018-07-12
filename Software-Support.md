@@ -33,9 +33,9 @@ If you find your daemon or wallet with no connections, you'll need to manually a
 - Close your wallet/daemon process, if it's open
 - Download the most recent bootstrap [here](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/bootstrap-7_11_18.zip)
 - Unzip it, and navigate to your OS's respective data directory:
-  - Mac: ~/Library/Application Support/Stipend
-  - Linux: ~/.stipend
-  - Windows: %Appdata%/Stipend
+  Mac: ~/Library/Application Support/Stipend
+  Linux: ~/.stipend
+  Windows: %Appdata%/Stipend
 - Remove all files EXCEPT wallet.dat
 - Move files from bootstrap into the data folder
 - Reopen the wallet and wait a few minutes
