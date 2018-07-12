@@ -44,3 +44,10 @@ libqrencode (optional) can be installed with:
     sudo apt-get install libqrencode-dev
 
 ***
+
+### Stipend Daemon
+
+Now that all the libraries are installed, all that's necessary to compile the daemon. Helpfully, we have a shell file that already includes all the necessary commands to do so:
+
+    sudo ./compile-daemon.sh
+    sudo strip stipendd
