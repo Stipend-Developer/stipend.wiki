@@ -47,13 +47,13 @@ libqrencode (optional) can be installed with:
 
 ### Stipend Daemon
 
-Now that all the libraries are installed, all that's necessary to compile the daemon. Helpfully, we have a shell file that already includes all the necessary commands to do so:
+Now that all the libraries are installed, all that's necessary is to simply compile the daemon. Helpfully, we have a shell file that already includes all the necessary commands to do so:
 
     sudo ./compile-daemon.sh
     sudo strip stipendd
 
 ### Stipend-QT
 
-Now that all the libraries are installed, all that's necessary to compile the GUI wallet. Helpfully, we have a shell file that already includes all the necessary commands to do so:
+Now that all the libraries are installed, all that's necessary is to simply compile the GUI wallet. Helpfully, we have a shell file that already includes all the necessary commands to do so:
 
     sudo ./compile-qt.sh
