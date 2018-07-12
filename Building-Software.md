@@ -28,6 +28,10 @@ Optional dependencies:
 
 ## Ubuntu/Linux Build:
 
+The following sections outlines the steps necessary to build the stipendd/Stipend-Qt executables on an Ubuntu system.
+
+### Dependencies
+
     sudo apt-get install build-essential libtool automake autotools-dev autoconf pkg-config libssl-dev libgmp3-dev libevent-dev bsdmainutils
 
 On at least Ubuntu 14.04+ and Debian 7+ there are generic names for the individual Boost development packages, so the following can be used to only install necessary parts of boost:
