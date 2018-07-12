@@ -12,4 +12,4 @@ Each individual piece of software connected to the Stipend network operates thro
 
 ## GUI Wallet
 
-The GUI Wallet is perhaps the most important piece of software connected to Stipend's blockchain. It is the main user-facing application that manages the private keys to your individual assets, and can be conceptualized as the "control panel" through which you interact with the blockchain in its entirety. Compiled versions of Stipend's wallets are currently available for download [here](https://github.com/Stipend-Developer/stipend/wiki).
+The GUI Wallet is perhaps the most important piece of software connected to Stipend's blockchain. It is the main user-facing application that manages the private keys to your individual assets, and can be conceptualized as the "control panel" through which you interact with the blockchain in its entirety. Compiled versions of Stipend's wallets for Windows, Mac, and Linux are currently available for download [here](https://github.com/Stipend-Developer/stipend/wiki).
