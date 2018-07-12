@@ -74,6 +74,8 @@ One-liner:
 
 ### Updating Wallet
 
+Updating the GUI wallet is as simple as just closing the old wallet, removing it, and replacing it with the new wallet. The data folder is the same across all versions.
+
 ***
 
 ### Enabling Coin Control
