@@ -22,5 +22,7 @@ The GUI Wallet is perhaps the most important piece of software connected to Stip
 - [Updating Daemon](#updating-daemon)
 - [Updating Wallet](#updating-wallet)
 - [Enabling Coin Control](#enabling-coin-control)
+- [UTXO Splitting](#utxo-splitting)
+- [Input Explanation](#input-explanation)
 
 ***
