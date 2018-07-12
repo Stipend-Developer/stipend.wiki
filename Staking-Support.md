@@ -39,6 +39,8 @@ Using the above example, in spite of the fact that the individual with two input
 
 Staking is inherently random. The only true way to improve your chances of receiving a stake is to increase the number of coins staking in your wallet. As a result, it's impossible to predict when you'll receive a reward. Simply keep your wallet open and unlocked and you'll get rewarded eventually. Make sure that your wallet is unlocked and you're connected to the network as well. If you continue to have problems, contact one of the developers in the Discord: https://discord.gg/5JJgTwd
 
+***
+
 ### What is an Orphan?
 
 "Orphan blocks are those blocks which are not accepted into the blockchain network due to a time lag in the acceptance of the block in question into the blockchain as compared to the other qualifying block. Orphan blocks are valid and verified blocks, but are rejected ones. They are also called detached blocks as they exist in isolation from the blockchain."
