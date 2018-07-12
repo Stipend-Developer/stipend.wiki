@@ -26,7 +26,7 @@ The above links reference QT Wallet downloads for each individual OS. To install
 ***
 
 - [v4.0.0.1 Bootstrap - 7/11/18](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/bootstrap-7_11_18.zip)
-- [v4.0.0.1 Daemon Process - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/precompiled-daemon-4.0.0.1.zip)
+- [v4.0.0.1 Daemon Process - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/precompiled-daemon-4.0.0.1.zip)
 
 The above links reference miscellaneous items for use with the Stipend network. 
 
