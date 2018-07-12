@@ -80,6 +80,8 @@ Updating the GUI wallet is as simple as just closing the old wallet, removing it
 
 ### Enabling Coin Control
 
+In order to enable and display Coin Control, go to "Settings", then "Options", and click on the "Display" tab. Click on the checkbox next to "Display coin control features (experts only!)" and close the "Options" menu. Then go to "Send" and click on the newly created "Inputs" button.
+
 ***
 
 ### UTXO Splitting
