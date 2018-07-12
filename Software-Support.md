@@ -20,10 +20,9 @@ The GUI Wallet is perhaps the most important piece of software connected to Stip
 - [No Connections](#no-connections)
 - [Where is my Data Folder?](#where-is-my-data-folder)
 - [Balance Discrepancies](#balance-discrepancies)
+- [Enabling Coin Control](#enabling-coin-control)
 - [Updating Daemon](#updating-daemon)
 - [Updating Wallet](#updating-wallet)
-- [Enabling Coin Control](#enabling-coin-control)
-- [UTXO Splitting](#utxo-splitting)
 
 ***
 
@@ -54,6 +53,12 @@ If you find your GUI wallet with a discrepancy regarding the balance, the first 
 
 ***
 
+### Enabling Coin Control
+
+In order to enable and display Coin Control, go to "Settings", then "Options", and click on the "Display" tab. Click on the checkbox next to "Display coin control features (experts only!)" and close the "Options" menu. Then go to "Send" and click on the newly created "Inputs" button.
+
+***
+
 ### Updating Daemon
 
 In order to update the daemon when a new version comes out, simply follow the following steps:
@@ -75,13 +80,3 @@ One-liner:
 ### Updating Wallet
 
 Updating the GUI wallet is as simple as just closing the old wallet, removing it, and replacing it with the new wallet. The data folder is the same across all versions.
-
-***
-
-### Enabling Coin Control
-
-In order to enable and display Coin Control, go to "Settings", then "Options", and click on the "Display" tab. Click on the checkbox next to "Display coin control features (experts only!)" and close the "Options" menu. Then go to "Send" and click on the newly created "Inputs" button.
-
-***
-
-### UTXO Splitting
