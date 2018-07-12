@@ -9,7 +9,7 @@ This wiki contains additional development information and answers questions abou
 - [Staking Support/FAQ](staking-support)
 - [Masternode Support/FAQ](masternode-support)
 - [Software Support/FAQ](software-support)
-- [Building Daemon/Wallet](contribution-guidelines)
+- [Building Daemon/Wallet](building-software)
 - [Masternode Setup](masternode-setup)
 
 ***
