@@ -47,3 +47,8 @@ Once you've created a server and SSHed into it correctly, you'll need to initial
 
       sudo apt-get update
       sudo apt-get install dh-autoreconf build-essential libtool autotools-dev autoconf automake libssl-dev libboost-all-dev libevent-dev bsdmainutils libminiupnpc-dev libprotobuf-dev protobuf-compiler libqrencode-dev software-properties-common libgmp3-dev git nano
+      sudo apt-get install libdb5.3++ libboost-all-dev
+      sudo git clone https://github.com/Stipend-Developer/stipend.git
+      cd stipend
+      sudo chmod +x ./compile-daemon.sh
+      sudo ./compile-daemon.sh
