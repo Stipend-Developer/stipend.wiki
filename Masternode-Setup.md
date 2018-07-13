@@ -62,3 +62,8 @@ Once the daemon is compiled/downloaded, you'll need to create the conf file and 
       sudo nano stipend.conf
 
 - Self-Compiled Daemon     
+
+      cd ~/stipend/src
+      sudo ./stipendd --daemon
+      cd ~/.stipend
+      sudo nano stipend.conf
