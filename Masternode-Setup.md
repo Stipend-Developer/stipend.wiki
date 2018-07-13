@@ -109,7 +109,13 @@ Once the daemon is compiled/downloaded, you'll need to create the conf file and 
       
       addnode=spd.overemo.com
 
-  Replace the "IP" with the IP address of the server, and the "GENKEY" with the key generated from the "masternode genkey" output explained in "[Setting up Desktop Wallet](#setting-up-desktop-wallet)."
+  Replace the "IP" with the IP address of the server, and the "GENKEY" with the key generated from the "masternode genkey" output explained in "[Setting up Desktop Wallet](#setting-up-desktop-wallet)." Once this is finished, you can start the daemon:
+
+      cd ~
+      sudo ./stipendd --daemon
+      sudo ./stipendd getinfo
+
+  You'll now need to wait for the daemon to finish syncing with the network. Make sure that you have connections and the number of blocks is increasing. You may need to wait a few minutes before the daemon connects to the network. Once this is finished, you can now go and create your Masternode
 
 - Self-Compiled Daemon     
 
