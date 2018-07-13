@@ -13,6 +13,7 @@ The following sections outlines the steps necessary to build a hot/cold Masterno
 - [Setting up VPS](#setting-up-vps)
 - [Masternode Configuration](#masternode-configuration)
 - [Starting Masternode](#starting-masternode)
+- [VIN Error](#vin-error)
 
 ***
 
@@ -216,3 +217,7 @@ Once everything else is completed, you can now start your Masternode. Open your 
       sudo ./stipendd masternode status
 
 If you get a status of "9", then everything's correct and your Masternode will run indefinitely. If you get anything else, consult "[Masternode Statuses](masternode-support#masternode-statuses)"
+
+***
+
+### VIN Error
