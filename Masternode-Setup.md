@@ -195,4 +195,4 @@ Now that the VPS is configured, go back to your Desktop. Find your Stipend data 
 Create a new file in Notepad or another text editor. Enter in one line:
 
     MN_NAME IP:46978 Priv_Key TXID Output_Index
-    ex: MN1 1.1.1.1:46978 n48s69BMvVNuFUzdGfDb6SJeBqAfNP8iYTkK7z84Uq14W7KEH4 08ae46075bad8d8a581f4280c05b171999c5c563f01ea2c59d5e424063ddec9d 0
+    ex. MN1 1.1.1.1:46978 n48s69BMvVNuFUzdGfDb6SJeBqAfNP8iYTkK7z84Uq14W7KEH4 08ae46075bad8d8a581f4280c05b171999c5c563f01ea2c59d5e424063ddec9d 0
