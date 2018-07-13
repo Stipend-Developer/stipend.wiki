@@ -56,6 +56,8 @@ If your Masternode is getting a VIN Error on startup, this means that something 
 - You may have spent some of the collateral SPD in another transaction
 - You have a problem with your configuration file. Make sure that everything is correct
 
+Make sure to check over everything. If you still cannot get it working, contact the developers or a Community Helper in the Discord: https://discord.gg/5JJgTwd
+
 ***
 
 ### Is My Masternode Running?
