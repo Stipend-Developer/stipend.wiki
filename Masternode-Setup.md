@@ -23,4 +23,6 @@ First sent 5000 SPD exactly to a newly created address, in one input. If the amo
     masternode genkey
     masternode outputs
 
-The 
+The first command will output a random key. Save this key and remember it for later, as you'll need it when setting up the VPS. The second command will output a string, an example shown below:
+
+    "08ae46075bad8d8a581f4280c05b171999c5c563f01ea2c59d5e424063ddec9d" : "0"
