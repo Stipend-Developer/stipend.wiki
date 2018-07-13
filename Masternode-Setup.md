@@ -35,10 +35,10 @@ For this part of the guide, you'll need a VPS server. This guide is not going to
 
 - Use the Precompiled Daemon
 
-    sudo apt-get update
-    sudo apt-get install wget libdb5.3++ libboost-all-dev unzip
-    sudo wget https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/precompiled-daemon-4.0.0.1.zip
-    sudo unzip precompiled-daemon-4.0.0.1.zip
-    sudo rm precompiled-daemon-4.0.0.1.zip
+      sudo apt-get update
+      sudo apt-get install wget libdb5.3++ libboost-all-dev unzip
+      sudo wget https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/precompiled-daemon-4.0.0.1.zip
+      sudo unzip precompiled-daemon-4.0.0.1.zip
+      sudo rm precompiled-daemon-4.0.0.1.zip
 
 - Compile the Daemon yourself
