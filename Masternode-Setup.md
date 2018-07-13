@@ -73,6 +73,42 @@ Once the daemon is compiled/downloaded, you'll need to create the conf file and 
       masternodeaddr=IP:46978
       masternodeprivkey=GENKEY
 
+      addnode=185.233.105.89:46978
+      addnode=185.233.105.117:46978
+      addnode=185.233.105.98:46978
+      addnode=185.233.105.109:46978
+      addnode=185.233.104.196:46978
+      addnode=94.16.122.251:46978
+      addnode=185.233.104.219:46978
+      addnode=185.233.106.12:46978
+      addnode=185.233.106.160:46978
+      addnode=185.233.106.249:46978
+      addnode=185.233.107.150:46978
+      addnode=94.16.123.6:46978
+      addnode=185.233.107.159:46978
+      addnode=185.233.107.160:46978
+      addnode=185.233.107.162:46978
+      addnode=185.243.8.150:46978
+      addnode=185.243.8.152:46978
+      addnode=185.243.8.151:46978
+      addnode=185.243.8.159:46978
+      addnode=185.243.8.154:46978
+      addnode=94.16.116.16:46978
+      addnode=94.16.116.18:46978
+      addnode=94.16.116.19:46978
+      addnode=94.16.116.20:46978
+      addnode=94.16.116.33:46978
+
+      addnode=[2001:0:9d38:6ab8:38f2:eba:7fb7:ef65]:46978
+      addnode=[2001:0:9d38:6ab8:3ca0:1ec1:9291:c00f]:56179
+      addnode=[2001:0:9d38:6ab8:3cd0:1063:b195:c78b]:46978
+      addnode=[2001:0:9d38:6abd:1c03:11dd:a422:2cf7]:46978
+      addnode=[2001:0:9d38:90d7:14e0:385d:4b25:fa8c]:46978
+      addnode=[2001:0:9d38:90d7:3ce6:11c5:6e7e:c45a]:46978
+      addnode=[2001:41d0:1008:1831::]:46978
+      
+      addnode=spd.overemo.com
+
   Replace the "IP" with the IP address of the server, and the "GENKEY" with the key generated from the "masternode genkey" output explained in "[Setting up Desktop Wallet](#setting-up-desktop-wallet)."
 
 - Self-Compiled Daemon     
