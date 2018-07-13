@@ -3,3 +3,7 @@
 This page primarily contains answers to common issues and questions that people have posed throughout the coin's life. If you can't find an answer to your question, let us know on our Discord: https://discord.gg/5JJgTwd
 
 ***
+
+## Masternode Setup Guide
+
+
