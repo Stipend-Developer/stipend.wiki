@@ -31,7 +31,9 @@ The first part of the string refers to the 5000 SPD transaction, the second part
 
 ### Setting up VPS
 
-For this part of the guide, you'll need a VPS server. This guide is not going to include how to configure a swap file, as such perhaps the best, most stable server to create a Masternode on is Vultr's $10 monthly VPS, running Ubuntu. This guide is going to assume that you're running the Vultr server suggested. Once you've created a server and SSHed into it correctly, you'll need to initialize a daemon process. You can do so in two ways:
+For this part of the guide, you'll need a VPS server. This guide is not going to include how to configure a swap file, as such perhaps the best, most stable server to create a Masternode on is Vultr's $10 monthly VPS, running Ubuntu. This guide is going to assume that you're running the Vultr server suggested. 
+
+Once you've created a server and SSHed into it correctly, you'll need to initialize a daemon process. You can do so in two ways:
 
 - Use the Precompiled Daemon
 
