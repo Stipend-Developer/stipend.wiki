@@ -6,7 +6,7 @@ This page primarily contains answers to common issues and questions that people 
 
 ## Masternode Setup Guide
 
-The following sections outlines the steps necessary to build a hot/cold Masternode setup on a VPS/Desktop wallet.
+The following sections outlines the steps necessary to build a hot/cold Masternode setup on a VPS/Desktop wallet. If you're having problems with the setup process, consult the FAQ regarding Masternode setup [here](masternode-support)
 
 **Contents**
 - [Setting up Desktop](#setting-up-desktop)
@@ -15,3 +15,7 @@ The following sections outlines the steps necessary to build a hot/cold Masterno
 - [Starting Masternode](#starting-masternode)
 
 ***
+
+### Setting up Desktop
+
+First sent 5000 SPD exactly to a newly created address. Note that it must have 
