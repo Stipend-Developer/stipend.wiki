@@ -29,6 +29,8 @@ The first command will output a random key. Save this key and remember it for la
 
 The first part of the string refers to the 5000 SPD transaction, the second part refers to the output index of the transaction. Save both of these, you'll also need them later when creating the Masternode.
 
+***
+
 ### Setting up VPS
 
 For this part of the guide, you'll need a VPS server. This guide is not going to include how to configure a swap file, as such perhaps the best, most stable server to create a Masternode on is Vultr's $10 monthly VPS, running Ubuntu. This guide is going to assume that you're running the Vultr server suggested. 
@@ -179,3 +181,7 @@ Once the daemon is compiled/downloaded, you'll need to create the conf file and 
       sudo ./stipendd getinfo
 
   You'll now need to wait for the daemon to finish syncing with the network. Make sure that you have connections and the number of blocks is increasing. You may need to wait a few minutes before the daemon connects to the network. Once this is finished, you can now go and create your Masternode.
+
+***
+
+### Masternode Configuration
