@@ -13,6 +13,7 @@ A Masternode refers to the idea of putting up a specific number of coins (5000 S
 **Contents**
 - [Collateral Maturation Time](#collateral-maturation-time)
 - [Masternode Statuses](#masternode-statuses)
+- [VIN Error on Start](#vin-error-on-start)
 - [Is My Masternode Running?](#is-my-masternode-running)
 - [Where Are My Rewards?](#where-are-my-rewards)
 
