@@ -185,3 +185,10 @@ Once the daemon is compiled/downloaded, you'll need to create the conf file and 
 ***
 
 ### Masternode Configuration
+
+Now that the VPS is configured, go back to your Desktop. Find your Stipend data folder:
+
+- Mac: ~/Library/Application Support/Stipend
+- Windows: %APPDATA/Stipend
+- Linux: ~/.stipend
+ 
