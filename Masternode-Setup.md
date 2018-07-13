@@ -117,7 +117,7 @@ Once the daemon is compiled/downloaded, you'll need to create the conf file and 
 
   You'll now need to wait for the daemon to finish syncing with the network. Make sure that you have connections and the number of blocks is increasing. You may need to wait a few minutes before the daemon connects to the network. Once this is finished, you can now go and create your Masternode.
 
-- Self-Compiled Daemon     
+####Self-Compiled Daemon     
 
       cd ~/stipend/src
       sudo ./stipendd --daemon
