@@ -198,3 +198,21 @@ Create a new file in Notepad or another text editor. Enter in one line:
     ex. MN1 1.1.1.1:46978 n48s69BMvVNuFUzdGfDb6SJeBqAfNP8iYTkK7z84Uq14W7KEH4 08ae46075bad8d8a581f4280c05b171999c5c563f01ea2c59d5e424063ddec9d 0
 
 Save the file as "masternode.conf". Note that it must be a .conf file, not a .txt file or any other extension.
+
+***
+
+### Starting Masternode
+
+Once everything else is completed, you can now start your Masternode. Open your wallet and go to the "Masternode" tab. Click on the "Update" button and then "Start All." You'll know if you've done everything correctly if you get a message confirming that your Masternode has started. To confirm that your Masternode has been accepted by the network, go back to your VPS, and enter the following commands:
+
+- Precompiled Daemon
+
+      cd ~
+      sudo ./stipendd masternode status
+
+- Self-Compiled Daemon     
+
+      cd ~/stipend/src
+      sudo ./stipendd masternode status
+
+If you get a status of "9", then everything's correct and your Masternode will run indefinitely. If you get anything else, consult "[Masternode Support](masternode-support)"
