@@ -44,3 +44,6 @@ Once you've created a server and SSHed into it correctly, you'll need to initial
       sudo rm precompiled-daemon-4.0.0.1.zip
 
 - Compile the Daemon yourself
+
+      sudo apt-get update
+      sudo apt-get install dh-autoreconf build-essential libtool autotools-dev autoconf automake libssl-dev libboost-all-dev libevent-dev bsdmainutils libminiupnpc-dev libprotobuf-dev protobuf-compiler libqrencode-dev software-properties-common libgmp3-dev git nano
