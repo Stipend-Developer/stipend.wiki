@@ -203,7 +203,7 @@ Save the file as "masternode.conf". Note that it must be a .conf file, not a .tx
 
 ### Starting Masternode
 
-Once everything else is completed, you can now start your Masternode. Open your wallet and go to the "Masternode" tab. Click on the "Update" button and then "Start All." You'll know if you've done everything correctly if you get a message confirming that your Masternode has started. To confirm that your Masternode has been accepted by the network, go back to your VPS, and enter the following commands:
+Once everything else is completed, you can now start your Masternode. Open your wallet and go to the "Masternode" tab. Click on the "Update" button and then "Start All." You'll know if you've done everything correctly if you get a message confirming that your Masternode has started. To ensure that your Masternode has been accepted by the network, go back to your VPS and enter the following commands:
 
 - Precompiled Daemon
 
