@@ -35,7 +35,7 @@ For this part of the guide, you'll need a VPS server. This guide is not going to
 
 Once you've created a server and SSHed into it correctly, you'll need to initialize a daemon process. You can do so in two ways:
 
-- Use the Precompiled Daemon
+- Precompiled Daemon
 
       sudo apt-get update
       sudo apt-get install wget libdb5.3++ libboost-all-dev unzip
@@ -43,7 +43,7 @@ Once you've created a server and SSHed into it correctly, you'll need to initial
       sudo unzip precompiled-daemon-4.0.0.1.zip
       sudo rm precompiled-daemon-4.0.0.1.zip
 
-- Compile the Daemon yourself
+- Self-Compiled Daemon
 
       sudo apt-get update
       sudo apt-get install dh-autoreconf build-essential libtool autotools-dev autoconf automake libssl-dev libboost-all-dev libevent-dev bsdmainutils libminiupnpc-dev libprotobuf-dev protobuf-compiler libqrencode-dev software-properties-common libgmp3-dev git nano
@@ -52,3 +52,13 @@ Once you've created a server and SSHed into it correctly, you'll need to initial
       cd stipend
       sudo chmod +x ./compile-daemon.sh
       sudo ./compile-daemon.sh
+
+Once the daemon is compiled/downloaded, you'll need to create the conf file and populate it with the information gathered from the "[Setting up Desktop Wallet](#setting-up-desktop-wallet)" portion of the guide. Enter the following commands:
+
+- Precompiled Daemon
+
+      sudo ./stipendd --daemon
+      cd ~/.stipend
+      sudo nano stipend.conf
+
+- Self-Compiled Daemon     
