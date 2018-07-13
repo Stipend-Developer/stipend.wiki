@@ -61,7 +61,7 @@ Once the daemon is compiled/downloaded, you'll need to create the conf file and 
       cd ~/.stipend
       sudo nano stipend.conf
 
-Now enter the following in the conf file:
+  Now enter the following in the conf file:
 
       rpcuser=user
       rpcpassword=password
