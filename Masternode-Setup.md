@@ -70,10 +70,10 @@ Now enter the following in the conf file:
       daemon=1
       staking=0
       masternode=1
-      masternodeaddr=IP*:46978
-      masternodeprivkey=GENKEY**
+      masternodeaddr=IP:46978
+      masternodeprivkey=GENKEY
 
-*
+Replace the "IP" with the IP address of the server, and the "GENKEY" with the key generated from the "masternode genkey" output explained in "[Setting up Desktop Wallet](#setting-up-desktop-wallet)."
 
 - Self-Compiled Daemon     
 
