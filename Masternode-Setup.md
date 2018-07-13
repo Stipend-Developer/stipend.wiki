@@ -6,4 +6,4 @@ This page primarily contains answers to common issues and questions that people 
 
 ## Masternode Setup Guide
 
-
+The following sections outlines the steps necessary to build a hot/cold Masternode setup on a VPS/Desktop wallet.
