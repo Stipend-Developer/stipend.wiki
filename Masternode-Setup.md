@@ -73,7 +73,7 @@ Once the daemon is compiled/downloaded, you'll need to create the conf file and 
       masternodeaddr=IP:46978
       masternodeprivkey=GENKEY
 
-Replace the "IP" with the IP address of the server, and the "GENKEY" with the key generated from the "masternode genkey" output explained in "[Setting up Desktop Wallet](#setting-up-desktop-wallet)."
+  Replace the "IP" with the IP address of the server, and the "GENKEY" with the key generated from the "masternode genkey" output explained in "[Setting up Desktop Wallet](#setting-up-desktop-wallet)."
 
 - Self-Compiled Daemon     
 
