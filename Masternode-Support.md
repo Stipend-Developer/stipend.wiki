@@ -47,6 +47,12 @@ Before setting up a Masternode, you must make sure that your collateral transact
 
 ***
 
+### VIN Error on Start
+
+
+
+***
+
 ### Is My Masternode Running?
 
 In order to check if your Masternode is currently running, first check to see if you can find your Masternode enabled on one of Stipend's explorers (spd.overemo.com / explorer.stipend.me). If so, then make sure if your VPS/Desktop wallet is showing the correct status. 
