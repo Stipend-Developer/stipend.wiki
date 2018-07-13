@@ -30,3 +30,15 @@ The first command will output a random key. Save this key and remember it for la
 The first part of the string refers to the 5000 SPD transaction, the second part refers to the output index of the transaction. Save both of these, you'll also need them later when creating the Masternode.
 
 ### Setting up VPS
+
+For this part of the guide, you'll need a VPS server. This guide is not going to include how to configure a swap file, as such perhaps the best, most stable server to create a Masternode on is Vultr's $10 monthly VPS, running Ubuntu. Once you've created a server and SSHed into it correctly, you'll need to initialize a daemon process. You can do so in two ways:
+
+- Use the Precompiled Daemon
+
+    sudo apt-get update
+    sudo apt-get install wget libdb5.3++ libboost-all-dev unzip
+    sudo wget https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/precompiled-daemon-4.0.0.1.zip
+    sudo unzip precompiled-daemon-4.0.0.1.zip
+    sudo rm precompiled-daemon-4.0.0.1.zip
+
+- Compile the Daemon yourself
