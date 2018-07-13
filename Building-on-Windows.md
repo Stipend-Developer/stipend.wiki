@@ -16,3 +16,5 @@ The following sections outlines the steps necessary to build the stipendd/Stipen
 - [Stipend-QT](#stipend-qt)
 
 ***
+
+### Coming soon, will create a new server and build from scratch.
