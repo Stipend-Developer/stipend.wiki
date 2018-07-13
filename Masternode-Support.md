@@ -49,7 +49,12 @@ Before setting up a Masternode, you must make sure that your collateral transact
 
 ### VIN Error on Start
 
+If your Masternode is getting a VIN Error on startup, this means that something is specifically wrong with your configuration. There may be a few reasons for this:
 
+- The transaction has not matured. Remember that you'll need to wait at least 600 confirmations
+- You didn't deposit the collateral in EXACTLY one transaction
+- You may have spent some of the collateral SPD in another transaction
+- You have a problem with your configuration file. Make sure that your privkey/TXID/index are correct
 
 ***
 
