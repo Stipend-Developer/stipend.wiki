@@ -13,7 +13,6 @@ The following sections outlines the steps necessary to build a hot/cold Masterno
 - [Setting up VPS](#setting-up-vps)
 - [Masternode Configuration](#masternode-configuration)
 - [Starting Masternode](#starting-masternode)
-- [VIN Error](#vin-error)
 
 ***
 
