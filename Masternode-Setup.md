@@ -27,4 +27,4 @@ The first command will output a random key. Save this key and remember it for la
 
     "08ae46075bad8d8a581f4280c05b171999c5c563f01ea2c59d5e424063ddec9d" : "0"
 
-The first part of the string refers to the 5000 SPD transaction, the second part refers to the output index of the transaction. Save both of these, you'll also need them later.
+The first part of the string refers to the 5000 SPD transaction, the second part refers to the output index of the transaction. Save both of these, you'll also need them later when creating the Masternode.
