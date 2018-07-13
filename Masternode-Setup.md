@@ -20,6 +20,6 @@ The following sections outlines the steps necessary to build a hot/cold Masterno
 
 First sent 5000 SPD exactly to a newly created address, in one input. If the amount set is not 5000 SPD, then you won't be able to create your Masternode. Next, wait for at least 600 confirmations on that transaction, as it needs to mature before being accepted by the network. Once both these prerequisites are fulfilled, go to "Help", "Debug Window", and "Console" in your wallet and type these commands, one by one:
 
-  masternode genkey
-  masternode outputs
+    masternode genkey
+    masternode outputs
 
