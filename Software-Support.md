@@ -37,6 +37,12 @@ If you find your daemon or wallet with no connections, you'll need to manually a
 - Move files from bootstrap into the data folder
 - Reopen the wallet and wait a few minutes
 
+If you still have no connections, try adding these nodes (copy and paste into stipend.conf in your data folder):
+    
+    addnode=45.77.103.39:46978
+    addnode=149.28.61.137:46978
+    addnode=207.148.29.157:46978
+
 ***
 
 ### Where is my Data Folder?
