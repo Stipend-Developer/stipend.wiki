@@ -42,6 +42,22 @@ If you still have no connections, try adding these nodes (copy and paste into st
     addnode=45.77.103.39:46978
     addnode=149.28.61.137:46978
     addnode=207.148.29.157:46978
+    addnode=45.32.1.154:46978
+    addnode=149.28.55.16:46978
+    addnode=149.28.48.108:46978
+    addnode=45.77.156.56:46978
+    addnode=149.28.225.249:46978
+    addnode=149.28.59.79:46978
+    addnode=45.77.159.63:46978
+    addnode=45.77.152.136:46978
+    addnode=64.154.38.191:46978
+    addnode=149.28.52.83:46978
+    addnode=8.9.36.42:46978
+    addnode=45.77.207.90:46978
+    addnode=140.82.11.159:46978
+    addnode=149.28.230.142:46978
+    addnode=8.9.8.80:46978
+    addnode=149.28.236.185:46978
 
 ***
 
