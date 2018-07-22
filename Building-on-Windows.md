@@ -55,5 +55,5 @@ Now download and install Berkeley-DB:
     sudo tar zxvf db-4.8.30.NC.tar.gz
     
     cd db-4.8.30.NC/build_unix
-    ../dist/configure --enable-cxx --disable-shared --with-pic
-    make install
+    sudo ../dist/configure --enable-cxx --disable-shared --with-pic
+    sudo make install
