@@ -73,7 +73,7 @@ Copy and paste this and put it in compile-db.sh:
     ../dist/configure \
         --disable-replication \
         --enable-mingw \
-        --enable-cxx \  
+        --enable-cxx \
         --host x86 \
         --prefix=$MXE_PATH/usr/i686-w64-mingw32.static
 
