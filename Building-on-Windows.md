@@ -40,8 +40,9 @@ Modify the following two lines as shown:
     $(PKG)_CHECKSUM := xxx
     $(PKG)_CHECKSUM := ec3f5c9714ba0fd45cb4e087301eb1336c317e0d20b575a125050470e8089e4d
 
-Then go back and build MXE. Enter the following lines, one at a time:
+Then go back and build MXE:
 
+    cd ..
     make MXE_TARGETS="i686-w64-mingw32.static" boost
     make MXE_TARGETS="i686-w64-mingw32.static" qttools
     make MXE_TARGETS="i686-w64-mingw32.static" miniupnpc
