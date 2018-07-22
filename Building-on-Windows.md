@@ -43,6 +43,7 @@ Modify the following two lines as shown:
 Save the file, then go back and build MXE:
 
     cd ..
+    sudo make build-only-openssl_i686-w64-mingw32.static
     sudo make MXE_TARGETS="i686-w64-mingw32.static" boost
     sudo make MXE_TARGETS="i686-w64-mingw32.static" qttools
     sudo make MXE_TARGETS="i686-w64-mingw32.static" miniupnpc
