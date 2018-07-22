@@ -53,7 +53,8 @@ Now download and install Berkeley-DB:
     cd ~
     sudo wget 'http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz'
     sudo tar zxvf db-4.8.30.NC.tar.gz
-    sudo cd db-4.8.30.NC
+    
+    cd db-4.8.30.NC
     sudo touch compile-db.sh
     sudo chmod ugo+x compile-db.sh
     sudo nano compile-db.sh
