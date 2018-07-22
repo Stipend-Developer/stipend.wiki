@@ -32,11 +32,12 @@ Once this is downloaded, you'll have to downgrade OpenSSL to have it be compatib
     cd mxe/src
     sudo nano openssl.mk
 
-Modify the following line as shown:
+Modify the following two lines as shown:
 
     $(PKG)_VERSION  := 1.x.x
     $(PKG)_VERSION  := 1.0.2o
 
-Modify the following line as shown:
+    $(PKG)_CHECKSUM := xxx
+    $(PKG)_CHECKSUM := ec3f5c9714ba0fd45cb4e087301eb1336c317e0d20b575a125050470e8089e4d
 
    
