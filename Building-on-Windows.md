@@ -24,5 +24,19 @@ The following sections outlines the steps necessary to build the stipendd/Stipen
 
 Next, you'll need to clone the MXE Github repo and install the necessary tools associated, including QT5 and Boost.
 
-    cd /mnt
-    git clone https://github.com/mxe/mxe.git
+    cd ~
+    sudo git clone https://github.com/mxe/mxe.git
+
+Once this is downloaded, you'll have to downgrade OpenSSL to have it be compatible with the source code currently used. 
+    
+    cd mxe/src
+    sudo nano openssl.mk
+
+Modify the following line as shown:
+
+    $(PKG)_VERSION  := 1.x.x
+    $(PKG)_VERSION  := 1.0.2o
+
+Modify the following line as shown:
+
+   
