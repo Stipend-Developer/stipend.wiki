@@ -22,12 +22,12 @@ The following sections outlines the steps necessary to build the stipendd/Stipen
     sudo apt-get install p7zip-full autoconf automake autopoint bash bison bzip2 cmake flex gettext git g++ gperf intltool libffi-dev libtool libltdl-dev libssl-dev libxml-parser-perl 
     sudo apt-get install make openssl patch perl pkg-config python ruby scons sed unzip wget xz-utils libtool-bin libgdk-pixbuf2.0-dev g++-multilib libc6-dev upx -y
 
-Next, you'll need to clone the MXE Github repo and install the necessary tools associated, including QT5 and Boost.
+Next, you'll need to clone the MXE Github repo and install the necessary tools associated, including QT5 and Boost:
 
     cd ~
     sudo git clone https://github.com/mxe/mxe.git
 
-Once this is downloaded, you'll have to downgrade OpenSSL to have it be compatible with the source code currently used. 
+Once this is downloaded, you'll have to downgrade OpenSSL to have it be compatible with the source code currently used: 
     
     cd mxe/src
     sudo nano openssl.mk
@@ -47,3 +47,13 @@ Save the file, then go back and build MXE:
     sudo make MXE_TARGETS="i686-w64-mingw32.static" boost
     sudo make MXE_TARGETS="i686-w64-mingw32.static" qttools
     sudo make MXE_TARGETS="i686-w64-mingw32.static" miniupnpc
+
+Now download and install Berkeley-DB:
+
+    cd ~
+    sudo wget 'http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz'
+    sudo tar zxvf db-4.8.30.NC.tar.gz
+    sudo cd db-4.8.30.NC
+    sudo touch compile-db.sh
+    sudo chmod ugo+x compile-db.sh
+    sudo nano compile-db.sh
