@@ -54,28 +54,6 @@ Now download and install Berkeley-DB:
     sudo wget 'http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz'
     sudo tar zxvf db-4.8.30.NC.tar.gz
     
-    cd db-4.8.30.NC
-    sudo touch compile-db.sh
-    sudo chmod ugo+x compile-db.sh
-    sudo nano compile-db.sh
-
-Copy and paste this and put it in compile-db.sh:
-
-    #!/bin/bash
-    MXE_PATH=$HOME/mxe
-    sed -i "s/WinIoCtl.h/winioctl.h/g" src/dbinc/win_db.h
-    mkdir build_mxe
-    cd build_mxe
-
-    CC=$MXE_PATH/usr/bin/i686-w64-mingw32.static-gcc \
-    CXX=$MXE_PATH/usr/bin/i686-w64-mingw32.static-g++ \
-
-    ../dist/configure \
-        --disable-replication \
-        --enable-mingw \
-        --enable-cxx \
-        --host x86 \
-        --prefix=$MXE_PATH/usr/i686-w64-mingw32.static
-
-    make 2>&1 | tee ~/make-db-debug.txt
+    cd db-4.8.30.NC/build_unix
+    ../dist/configure --enable-cxx --disable-shared --with-pic
     make install
