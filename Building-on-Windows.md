@@ -65,6 +65,8 @@ Now just clone the Stipend source:
 
 Now that all the libraries are installed, all that's necessary is to simply compile the GUI wallet. Helpfully, we have a shell file that already includes all the necessary commands to do so, however we'll also need to compile leveldb and secp256k1 separately:
 
+    export PATH=$HOME/mxe/usr/bin:$PATH    
+
     cd ~/stipend/src/leveldb
     TARGET_OS=NATIVE_WINDOWS make CC=i686-w64-mingw32.static-g++ CXX=i686-w64-mingw32.static-g++ libleveldb.a libmemenv.a
     
