@@ -23,3 +23,6 @@ The following sections outlines the steps necessary to build the stipendd/Stipen
     sudo apt-get install make openssl patch perl pkg-config python ruby scons sed unzip wget xz-utils libtool-bin libgdk-pixbuf2.0-dev g++-multilib libc6-dev upx -y
 
 Next, you'll need to clone the MXE Github repo and install the necessary tools associated, including QT5 and Boost.
+
+    cd /mnt
+    git clone https://github.com/mxe/mxe.git
