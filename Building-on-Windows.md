@@ -12,7 +12,6 @@ The following sections outlines the steps necessary to build the stipendd/Stipen
 
 **Contents**
 - [Dependencies](#dependencies)
-- [Stipend Daemon](#stipend-daemon)
 - [Stipend-QT](#stipend-qt)
 
 ***
@@ -57,3 +56,15 @@ Now download and install Berkeley-DB:
     cd db-4.8.30.NC/build_unix
     sudo ../dist/configure --enable-cxx --disable-shared --with-pic
     sudo make install
+
+Now just clone the Stipend source:
+ 
+    sudo git clone https://github.com/Stipend-Developer/stipend.git
+
+## Stipend-QT
+
+Now that all the libraries are installed, all that's necessary is to simply compile the GUI wallet. Helpfully, we have a shell file that already includes all the necessary commands to do so, however we'll also need to compile leveldb and secp256k1 first:
+
+    cd ~
+    
+    
