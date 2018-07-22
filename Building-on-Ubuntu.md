@@ -43,17 +43,22 @@ libqrencode (optional) can be installed with:
 
     sudo apt-get install libqrencode-dev
 
+Now just clone the Stipend source:
+ 
+    sudo git clone https://github.com/Stipend-Developer/stipend.git
+
 ***
 
 ### Stipend Daemon
 
 Now that all the libraries are installed, all that's necessary is to simply compile the daemon. Helpfully, we have a shell file that already includes all the necessary commands to do so:
 
+    cd ~/stipend
     sudo ./compile-daemon.sh
-    sudo strip stipendd
 
 ### Stipend-QT
 
 Now that all the libraries are installed, all that's necessary is to simply compile the GUI wallet. Helpfully, we have a shell file that already includes all the necessary commands to do so:
 
+    cd ~/stipend
     sudo ./compile-qt.sh
