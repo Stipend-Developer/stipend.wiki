@@ -18,17 +18,17 @@ This wiki contains additional development information and answers questions abou
 
 ## Latest Release
 
-- [v4.0.0.1 QT Wallet - Windows Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/stipend-win-4.0.0.1.zip)
-- [v4.0.0.1 QT Wallet - Mac Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/stipend-mac-4.0.0.1.zip)
-- [v4.0.0.1 QT Wallet - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/stipend-linux-4.0.1.0.zip)
-- [v4.0.0.0 QT Wallet - Raspberry Pi Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.0/stipend-rpi-4.0.0.0.zip)
+- [v4.0.0.2 QT Wallet - Windows Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.2/stipend-win-4.0.0.2.zip)
+- [v4.0.0.2 QT Wallet - Mac Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.2/stipend-mac-4.0.0.2.zip)
+- [v4.0.0.2 QT Wallet - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.2/stipend-linux-4.0.0.2.zip)
+- [v4.0.0.2 QT Wallet - Raspberry Pi Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.2/stipend-rpi-4.0.0.2.zip)
 
 The above links reference QT Wallet downloads for each individual OS. To install, simply download the respective wallet process for your OS and open like a typical application.
 
 ***
 
 - [v4.0.0.1 Bootstrap - 7/11/18](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/bootstrap-7_11_18.zip)
-- [v4.0.0.1 Daemon Process - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.1/precompiled-daemon-4.0.0.1.zip)
+- [v4.0.0.2 Daemon Process - Linux Build](https://github.com/Stipend-Developer/stipend/releases/download/4.0.0.2/precompiled-daemon-4.0.0.2.zip)
 
 The above links reference miscellaneous items for use with the Stipend network. 
 
